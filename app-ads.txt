@@ -1,3 +1,7 @@
 google.com, pub-5958690019836359, DIRECT, f08c47fec0942fa0
 facebook.com, 1383561703586866, DIRECT, c3e20eee3f780d68
-
+# Equativ (Open Bidding, 2026-12-15)
+smartadserver.com, 4194-OB, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 4194, RESELLER, 060d053dcf45cbf3
+sharethrough.com, 4194-OB, RESELLER, 060d053dcf45cbf3
+sharethrough.com, 4194, RESELLER, 060d053dcf45cbf3
