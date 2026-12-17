@@ -108,7 +108,7 @@
             <div class="app-name">GPS Simulator（含農夫模式）</div>
         </div>
     </div>
-    <p class="update-date">最後更新：2026 年 5 月 19 日 &nbsp;｜&nbsp; 適用版本：v2.0 及以上</p>
+    <p class="update-date">最後更新：2026 年 12 月 17 日 &nbsp;｜&nbsp; 適用版本：v2.0 及以上</p>
 
     <p>本應用程式「<strong>GPS Simulator</strong>」（以下簡稱「本應用程式」或「本 App」）由個人開發者 <strong>Evan</strong> 開發及維護。本隱私權政策說明本 App 如何收集、使用、儲存及分享您的資訊，以及您所享有的控制權。</p>
     <p>使用本 App 即代表您同意本政策條款。若您不同意，請停止使用本 App。</p>
@@ -158,13 +158,13 @@
             </tr>
             <tr>
                 <td><strong>路徑規劃使用次數</strong></td>
-                <td>管理免費版 15 次路徑規劃限制</td>
+                <td>管理免費版 99 次路徑規劃限制</td>
                 <td>裝置本地 + Firebase</td>
                 <td><span class="tag tag-orange">⚠️ 上傳 Firebase（匿名）</span></td>
             </tr>
             <tr>
                 <td><strong>裝置廣告識別碼</strong></td>
-                <td>Google AdMob 提供個人化廣告（僅免費版）</td>
+                <td>Google AdMob 提供個人化廣告（免費版，以及未訂閱測速照相的用戶使用測速照相時）</td>
                 <td>由 Google 管理</td>
                 <td><span class="tag tag-blue">📡 由 Google 處理</span></td>
             </tr>
@@ -172,7 +172,7 @@
     </table>
 
     <div class="info-box">
-        ✅ <strong>Pro 版用戶</strong>：訂閱後不顯示任何廣告，AdMob SDK 不會對 Pro 用戶發送廣告請求，廣告識別碼不會被用於廣告投放。
+        ✅ <strong>Pro 版用戶</strong>：訂閱後不會出現獎勵廣告。唯一的例外是「測速照相」功能：它是獨立訂閱，Pro 不包含；未訂閱測速照相時，測速照相畫面仍會顯示橫幅廣告與獎勵廣告。
     </div>
 
     <h3>我們申請的系統權限</h3>
@@ -187,13 +187,14 @@
     <h2 id="s2">2. 廣告服務（Google AdMob 獎勵廣告）</h2>
 
     <div class="highlight">
-        ⚠️ 本應用程式<strong>免費版</strong>使用 <strong>Google AdMob</strong> 提供「<strong>獎勵廣告（Rewarded Ads）</strong>」服務。<strong>本 App 不含橫幅廣告、插頁廣告或任何其他廣告格式</strong>。廣告屬於<strong>選擇性觀看</strong>——只有在您主動點擊「看廣告」按鈕時才會播放，您可隨時選擇升級 Pro 版取代。
+        ⚠️ 本應用程式<strong>免費版</strong>使用 <strong>Google AdMob</strong> 提供「<strong>獎勵廣告（Rewarded Ads）</strong>」服務，獎勵廣告屬於<strong>選擇性觀看</strong>——只有在您主動點擊「看廣告」按鈕時才會播放，您可隨時選擇升級 Pro 版取代。另外，「<strong>測速照相</strong>」功能會對<strong>未訂閱該功能的用戶顯示橫幅廣告（Banner Ads）</strong>。本 App <strong>不含插頁廣告</strong>。
     </div>
 
     <h3>廣告觸發時機</h3>
     <ul>
-        <li><strong>路徑規劃次數已用完</strong>：免費版累計使用路徑規劃 15 次後，若您希望繼續使用，可選擇觀看一則獎勵廣告，獲得 +5 次額外配額；或升級 Pro 版享有無限次數。</li>
+        <li><strong>路徑規劃次數已用完</strong>：免費版累計使用路徑規劃 99 次後，若您希望繼續使用，可選擇觀看一則獎勵廣告，獲得 +5 次額外配額；或升級 Pro 版享有無限次數。</li>
         <li><strong>匯出最愛地點</strong>：免費版每次匯出 GPX 或 JSON 格式的最愛地點前，可選擇觀看一則獎勵廣告以完成匯出；或升級 Pro 版直接匯出。</li>
+        <li><strong>測速照相（未訂閱）</strong>：每觀看一則獎勵廣告可使用 2 小時，更新測速點資料前也需觀看一則獎勵廣告；測速照相頁面底部會顯示橫幅廣告。訂閱測速照相後不顯示上述廣告。</li>
     </ul>
 
     <h3>AdMob 可能收集的資訊</h3>
@@ -216,7 +217,7 @@
     <h3>如何限制廣告追蹤</h3>
     <ul>
         <li><strong>Android 裝置</strong>：前往「設定」→「Google」→「廣告」→ 開啟「退出廣告個人化」，或點擊「重設廣告 ID」。</li>
-        <li><strong>根本解決</strong>：升級為 <strong>Pro 版</strong>後，AdMob SDK 將完全不對您發送任何廣告請求。</li>
+        <li><strong>根本解決</strong>：升級為 <strong>Pro 版</strong>後不會出現獎勵廣告；若要在測速照相功能中也不出現廣告，需訂閱測速照相。</li>
     </ul>
 
     <!-- 3. Firebase -->
@@ -325,7 +326,7 @@
     <h3>廣告個人化</h3>
     <ul>
         <li>前往「Android 設定 → Google → 廣告」可重設廣告 ID 或啟用「退出廣告個人化」。</li>
-        <li>訂閱 <strong>Pro 版</strong>後，AdMob SDK 將完全停止對您投放廣告。</li>
+        <li>訂閱 <strong>Pro 版</strong>後不會出現獎勵廣告；測速照相功能需另外訂閱才不顯示廣告。</li>
     </ul>
 
     <h3>Firebase 資料</h3>
