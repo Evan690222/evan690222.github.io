@@ -7,3 +7,5 @@ sharethrough.com, 4194-OB, RESELLER, 060d053dcf45cbf3
 sharethrough.com, 4194, RESELLER, 060d053dcf45cbf3
 # OpenX (Open Bidding, 2026-12-17)
 openx.com, 687659943, RESELLER, 6a698e2ec38604c6
+# Unity Ads (2026-12-18)
+unity.com, 124832942, DIRECT, 96cabb5fbdde37a7
