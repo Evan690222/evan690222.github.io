@@ -108,7 +108,7 @@
             <div class="app-name">GPS Simulator（含農夫模式）</div>
         </div>
     </div>
-    <p class="update-date">最後更新：2026 年 12 月 17 日 &nbsp;｜&nbsp; 適用版本：v2.0 及以上</p>
+    <p class="update-date">最後更新：2026 年 12 月 18 日 &nbsp;｜&nbsp; 適用版本：v2.0 及以上</p>
 
     <p>本應用程式「<strong>GPS Simulator</strong>」（以下簡稱「本應用程式」或「本 App」）由個人開發者 <strong>Evan</strong> 開發及維護。本隱私權政策說明本 App 如何收集、使用、儲存及分享您的資訊，以及您所享有的控制權。</p>
     <p>使用本 App 即代表您同意本政策條款。若您不同意，請停止使用本 App。</p>
@@ -121,6 +121,7 @@
             <li><a href="#s2">廣告服務（Google AdMob 獎勵廣告）</a></li>
             <li><a href="#s3">Firebase 使用次數同步</a></li>
             <li><a href="#s4">Google Play 帳單服務</a></li>
+            <li><a href="#s4b">客服聊天室</a></li>
             <li><a href="#s5">地圖資料（OpenStreetMap）</a></li>
             <li><a href="#s6">資料儲存與分享</a></li>
             <li><a href="#s7">兒童隱私</a></li>
@@ -146,9 +147,9 @@
             </tr>
             <tr>
                 <td><strong>最愛地點 / 路線</strong></td>
-                <td>儲存使用者自訂的座標與路線</td>
-                <td>裝置本地</td>
-                <td><span class="tag tag-green">❌ 不上傳</span></td>
+                <td>儲存使用者自訂的座標與路線，並備份至雲端，重新安裝或換機時可還原</td>
+                <td>裝置本地 + Firebase</td>
+                <td><span class="tag tag-orange">⚠️ 備份至 Firebase</span></td>
             </tr>
             <tr>
                 <td><strong>應用程式設定</strong></td>
@@ -158,9 +159,21 @@
             </tr>
             <tr>
                 <td><strong>路徑規劃使用次數</strong></td>
-                <td>管理免費版 99 次路徑規劃限制</td>
+                <td>管理免費版 99 次路徑規劃限制與廣告觀看頻率</td>
                 <td>裝置本地 + Firebase</td>
-                <td><span class="tag tag-orange">⚠️ 上傳 Firebase（匿名）</span></td>
+                <td><span class="tag tag-orange">⚠️ 上傳 Firebase</span></td>
+            </tr>
+            <tr>
+                <td><strong>Google Play 訂閱憑證</strong></td>
+                <td>限制同一份訂閱可使用的裝置數、處理延後扣款等客服需求</td>
+                <td>Firebase</td>
+                <td><span class="tag tag-orange">⚠️ 上傳 Firebase（僅訂閱用戶）</span></td>
+            </tr>
+            <tr>
+                <td><strong>客服聊天室訊息</strong></td>
+                <td>回覆您的問題（僅在您主動傳送時）</td>
+                <td>Firebase，並轉送至開發者的 LINE</td>
+                <td><span class="tag tag-orange">⚠️ 自願提供</span></td>
             </tr>
             <tr>
                 <td><strong>裝置廣告識別碼</strong></td>
@@ -221,12 +234,13 @@
     </ul>
 
     <!-- 3. Firebase -->
-    <h2 id="s3">3. Firebase 使用次數同步</h2>
+    <h2 id="s3">3. Firebase 雲端同步</h2>
 
-    <p>本應用程式使用 <strong>Google Firebase Firestore</strong> 將路徑規劃的使用次數儲存於雲端。此機制的目的是：當您重新安裝 App 或更換裝置時，使用次數不會歸零，確保計算公平性。</p>
+    <p>本應用程式使用 <strong>Google Firebase Firestore</strong> 在雲端保存以下資料，目的是讓您重新安裝 App 或更換裝置時，設定與次數不會遺失：</p>
     <ul>
-        <li>同步的資料<strong>僅為整數計數值</strong>（使用次數），不包含任何個人識別資訊。</li>
-        <li>資料以<strong>匿名方式</strong>儲存，不與您的 Google 帳號或任何身分識別資訊綁定。</li>
+        <li>路徑規劃使用次數、廣告獎勵次數與觀看時間（確保計算公平性）。</li>
+        <li>最愛地點與路線的備份（名稱與座標）。</li>
+        <li>資料以 <strong>Android ID</strong>（系統提供給本 App 的裝置識別碼）作為識別，不需要建立帳號，也不與您的 Google 帳號、姓名或電子郵件綁定。</li>
         <li>Firebase 資料受 Google 隱私政策保護：<a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
     </ul>
     <div class="info-box">
@@ -239,8 +253,25 @@
     <p>Pro 版採用 <strong>Google Play 訂閱制</strong>（In-App Subscription）。所有付款流程均由 Google Play 安全處理，開發者<strong>不會收到</strong>您的信用卡號、銀行帳號或任何付款詳情。</p>
     <ul>
         <li>購買記錄由 Google Play 保管，受 <a href="https://policies.google.com/privacy" target="_blank">Google 隱私政策</a> 約束。</li>
-        <li>Pro 訂閱狀態在本地裝置快取，供離線時判斷使用，不另外上傳至開發者伺服器。</li>
+        <li>Pro 訂閱狀態會在本機快取，供離線時判斷使用。</li>
+        <li>為了限制同一份訂閱可使用的裝置數，App 會把訂閱憑證的雜湊值與 Android ID 儲存在 Firebase。</li>
+        <li>為了提供客服服務（例如以延後扣款作為補償，或協助停止重複的訂閱），App 會把您有效訂閱的購買憑證（purchase token）與 Android ID 上傳到 Firebase。開發者只會用它向 Google Play 查詢或調整該筆訂閱，無法取得您的信用卡、帳號或其他付款資訊。</li>
+        <li>開發者也可能以 Android ID 為您的裝置設定限時 Pro（例如活動或補償），App 只會讀取這台裝置自己的設定。</li>
     </ul>
+
+    <!-- 4-1. 客服聊天室 -->
+    <h2 id="s4b">4-1. 客服聊天室</h2>
+
+    <p>您可以在 App「設定 → 客服聊天室」傳訊息給開發者。使用這個功能時，我們會處理以下資料：</p>
+    <ul>
+        <li>您輸入的訊息內容與傳送時間。</li>
+        <li>識別碼：Firebase 匿名登入 ID、Android ID（用來把回覆送回您的裝置），以及推播通知用的 Firebase 推播權杖。</li>
+        <li>App 語言設定（用來把回覆翻譯成您的語言）。</li>
+        <li>若您勾選「附上裝置資訊」：App 版本、手機品牌與型號、Android 版本，以及最近一次一鍵診斷的查詢碼。</li>
+        <li>您選擇傳送的圖片（例如截圖，每則訊息最多 3 張）。圖片只透過系統的相片挑選器由您逐張選取，App 不會讀取您的相簿；上傳前會在手機上縮小並重新存檔，移除拍攝位置等 EXIF 資料。圖片存放在 Google Firebase（Cloud Storage），只有您與開發者可以讀取，並會以有效期 7 天的連結轉送到開發者的 LINE。</li>
+    </ul>
+    <p>訊息會儲存在 Google Firebase（Cloud Firestore）。為了讓開發者看懂並回覆，訊息會經 <strong>Google Cloud Translation</strong> 自動翻譯，並透過 <strong>LINE Messaging API</strong>（LY Corporation）轉送到開發者的 LINE 帳號；開發者在 LINE 的回覆也會經翻譯後送回 App。部分常見問題可能先由 AI（Anthropic 的 Claude）依您的訊息與圖片自動回覆，AI 的回覆會以 AI 客服的頭像顯示，開發者仍會看到完整對話。這些服務可能在您所在國家以外的地區處理資料。</p>
+    <p>這個功能完全自願使用，不使用就不會收集上述內容。請勿在訊息中提供密碼、付款資訊等敏感資料。您可以隨時在客服聊天室按「刪除對話」，刪除儲存在 Firebase 的對話紀錄與您傳送的圖片。已轉送到開發者 LINE 的訊息副本不會因此自動刪除；如需刪除，請透過下方聯絡方式告知，開發者會手動刪除。</p>
 
     <!-- 5. OpenStreetMap -->
     <h2 id="s5">5. 地圖資料（OpenStreetMap / osmdroid）</h2>
@@ -258,8 +289,6 @@
     <h3>本地儲存（不上傳）</h3>
     <p>以下資料<strong>僅儲存於您的裝置</strong>，不會傳送至任何外部伺服器：</p>
     <ul>
-        <li>最愛地點（名稱、緯度、經度）</li>
-        <li>儲存的路線資料</li>
         <li>應用程式設定（語言、介面強調色、搖桿速度、GPS 間隔等）</li>
         <li>最後使用的地圖位置</li>
         <li>廣告獎勵剩餘次數</li>
@@ -289,8 +318,32 @@
             <tr>
                 <td>Firebase Firestore</td>
                 <td>Google LLC</td>
-                <td>路徑規劃次數匿名同步</td>
+                <td>使用次數同步、最愛備份、客服訊息、訂閱憑證</td>
                 <td><a href="https://firebase.google.com/support/privacy" target="_blank">查看</a></td>
+            </tr>
+            <tr>
+                <td>Firebase Crashlytics</td>
+                <td>Google LLC</td>
+                <td>當機與錯誤報告</td>
+                <td><a href="https://firebase.google.com/support/privacy" target="_blank">查看</a></td>
+            </tr>
+            <tr>
+                <td>Firebase Cloud Messaging / Cloud Functions</td>
+                <td>Google LLC</td>
+                <td>推播通知、客服訊息翻譯與轉送</td>
+                <td><a href="https://firebase.google.com/support/privacy" target="_blank">查看</a></td>
+            </tr>
+            <tr>
+                <td>Google Cloud Translation</td>
+                <td>Google LLC</td>
+                <td>客服訊息自動翻譯</td>
+                <td><a href="https://policies.google.com/privacy" target="_blank">查看</a></td>
+            </tr>
+            <tr>
+                <td>LINE Messaging API</td>
+                <td>LY Corporation</td>
+                <td>把客服訊息轉送給開發者、接收開發者回覆</td>
+                <td><a href="https://line.me/zh-hant/terms/policy/" target="_blank">查看</a></td>
             </tr>
             <tr>
                 <td>Google Play Billing</td>
@@ -331,7 +384,8 @@
 
     <h3>Firebase 資料</h3>
     <ul>
-        <li>Firebase 中僅儲存匿名計數值，無個人識別資訊，無法追溯至特定使用者。如需確認或刪除相關紀錄，請透過下方聯絡方式聯繫我們。</li>
+        <li>Firebase 中的資料以 Android ID 識別，不包含姓名、電子郵件等身分資訊。如需確認或刪除相關紀錄，請在 App 設定畫面複製「APP ID」，透過下方聯絡方式告知我們。</li>
+        <li>客服聊天室的對話可以在 App 內按「刪除對話」自行刪除。</li>
     </ul>
 
     <h3>本地資料</h3>
