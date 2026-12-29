@@ -108,7 +108,7 @@
             <div class="app-name">GPS Simulator（含農夫模式）</div>
         </div>
     </div>
-    <p class="update-date">最後更新：2026 年 12 月 18 日 &nbsp;｜&nbsp; 適用版本：v2.0 及以上</p>
+    <p class="update-date">最後更新：2026 年 12 月 29 日 &nbsp;｜&nbsp; 適用版本：v2.0 及以上</p>
 
     <p>本應用程式「<strong>GPS Simulator</strong>」（以下簡稱「本應用程式」或「本 App」）由個人開發者 <strong>Evan</strong> 開發及維護。本隱私權政策說明本 App 如何收集、使用、儲存及分享您的資訊，以及您所享有的控制權。</p>
     <p>使用本 App 即代表您同意本政策條款。若您不同意，請停止使用本 App。</p>
@@ -119,9 +119,10 @@
         <ol>
             <li><a href="#s1">我們收集哪些資訊</a></li>
             <li><a href="#s2">廣告服務（Google AdMob 獎勵廣告）</a></li>
-            <li><a href="#s3">Firebase 使用次數同步</a></li>
+            <li><a href="#s3">Firebase 雲端同步</a></li>
             <li><a href="#s4">Google Play 帳單服務</a></li>
             <li><a href="#s4b">客服聊天室</a></li>
+            <li><a href="#s4c">玩家聊天室</a></li>
             <li><a href="#s5">地圖資料（OpenStreetMap）</a></li>
             <li><a href="#s6">資料儲存與分享</a></li>
             <li><a href="#s7">兒童隱私</a></li>
@@ -143,7 +144,13 @@
                 <td><strong>GPS 位置</strong></td>
                 <td>作為 Mock GPS 起始定位參考</td>
                 <td>裝置本地</td>
-                <td><span class="tag tag-green">❌ 不上傳</span></td>
+                <td><span class="tag tag-orange">⚠️ 不會自動上傳給開發者；測速照相的紀錄只有您按下上傳才會送出，見下一列</span></td>
+            </tr>
+            <tr>
+                <td><strong>測速照相的「記錄座標」與「行車路徑紀錄」</strong></td>
+                <td>改善測速點資料的準確度。使用測速照相偵測時，會記錄實際位置、行車路徑、時間、車速、方向、高度、Android ID、App 版本與手機型號。這兩項紀錄預設為開啟</td>
+                <td>裝置本地；按下上傳後存到開發者的 Google 雲端硬碟</td>
+                <td><span class="tag tag-orange">⚠️ 不自動上傳；您按下上傳才會送出</span></td>
             </tr>
             <tr>
                 <td><strong>最愛地點 / 路線</strong></td>
@@ -176,6 +183,54 @@
                 <td><span class="tag tag-orange">⚠️ 自願提供</span></td>
             </tr>
             <tr>
+                <td><strong>玩家聊天室的暱稱與訊息</strong></td>
+                <td>顯示給聊天室的其他玩家、處理檢舉與違規（僅在您主動加入時）</td>
+                <td>Firebase，部分訊息文字會經 Google 翻譯</td>
+                <td><span class="tag tag-orange">⚠️ 自願提供，其他玩家看得到</span></td>
+            </tr>
+            <tr>
+                <td><strong>電子寵物進度與金幣</strong></td>
+                <td>重新安裝後還原寵物的狀態</td>
+                <td>裝置本地 + Firebase</td>
+                <td><span class="tag tag-orange">⚠️ 上傳 Firebase</span></td>
+            </tr>
+            <tr>
+                <td><strong>推播代碼、App 版本與最後上線時間</strong></td>
+                <td>傳送更新等通知、了解使用中的版本</td>
+                <td>Firebase（以 Android ID 識別）</td>
+                <td><span class="tag tag-orange">⚠️ 上傳 Firebase</span></td>
+            </tr>
+            <tr>
+                <td><strong>分享的蘑菇座標、花田座標與路線</strong></td>
+                <td>提供給其他玩家使用（僅在您主動分享時）</td>
+                <td>Firebase</td>
+                <td><span class="tag tag-orange">⚠️ 自願提供，其他玩家看得到</span></td>
+            </tr>
+            <tr>
+                <td><strong>贊助時的顯示名稱</strong></td>
+                <td>顯示全服感謝特效（僅在您贊助時，可以留空）</td>
+                <td>裝置本地 + Firebase（只上傳遮罩後的名稱）</td>
+                <td><span class="tag tag-orange">⚠️ 自願提供，其他玩家看得到</span></td>
+            </tr>
+            <tr>
+                <td><strong>異常報告與診斷報告</strong></td>
+                <td>找出問題原因（僅在您按下傳送或匯出時）</td>
+                <td>裝置本地 + 開發者的 Google 雲端硬碟</td>
+                <td><span class="tag tag-orange">⚠️ 您按下後才上傳</span></td>
+            </tr>
+            <tr>
+                <td><strong>測速點的修改內容</strong></td>
+                <td>修正測速點資料（您在地圖上編輯並儲存測速點時）</td>
+                <td>裝置本地 + 開發者的 Google 雲端硬碟</td>
+                <td><span class="tag tag-orange">⚠️ 儲存編輯後自動上傳</span></td>
+            </tr>
+            <tr>
+                <td><strong>當機與錯誤紀錄、功能使用統計</strong></td>
+                <td>修正錯誤、了解功能使用情況</td>
+                <td>Firebase</td>
+                <td><span class="tag tag-orange">⚠️ 自動上傳</span></td>
+            </tr>
+            <tr>
                 <td><strong>裝置廣告識別碼</strong></td>
                 <td>Google AdMob 提供個人化廣告（免費版，以及未訂閱測速照相的用戶使用測速照相時）</td>
                 <td>由 Google 管理</td>
@@ -190,10 +245,27 @@
 
     <h3>我們申請的系統權限</h3>
     <ul>
-        <li><strong>ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION</strong>（位置）：讀取您的實際 GPS 位置，作為 Mock 起點或地圖定位參考。位置資料僅在裝置本地處理，不傳送至任何伺服器。</li>
+        <li><strong>ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION</strong>（位置）：讀取您的實際 GPS 位置，作為 Mock 起點或地圖定位參考。使用測速照相偵測時，實際位置與行車路徑會記錄在手機上，只有您按下上傳才會送給開發者（見下方「測速照相的行車紀錄」）；其他功能不會把您的真實位置上傳給開發者。另外，Google AdMob 可能在您允許位置權限時讀取大略位置。</li>
         <li><strong>SYSTEM_ALERT_WINDOW</strong>（顯示在其他應用程式上）：顯示懸浮搖桿、路徑面板等浮動視窗，為本 App 核心功能所必要。</li>
-        <li><strong>INTERNET</strong>（網際網路）：用於下載地圖圖磚（OpenStreetMap）、廣告載入（AdMob）及 Firebase 使用次數同步。</li>
+        <li><strong>INTERNET</strong>（網際網路）：用於下載地圖、搜尋地名、載入廣告、雲端同步，以及聊天室、推播與上傳報告。</li>
         <li><strong>FOREGROUND_SERVICE</strong>（前景服務）：維持搖桿及 Mock GPS 服務在背景持續運作。</li>
+    </ul>
+
+    <h3>測速照相的行車紀錄</h3>
+    <ul>
+        <li>「記錄座標」會在您經過測速照相機時記錄一次；「行車路徑紀錄」會在偵測期間持續記錄行車軌跡。兩項都預設為開啟，只在您使用測速照相偵測時記錄。</li>
+        <li>紀錄保存在手機上，不會自動上傳。只有您在測速照相設定中按下上傳時，才會送到開發者的 Google 雲端硬碟，檔名含 Android ID。開發者會下載到自己的電腦分析，累積資料庫只保存 Android ID 的雜湊值。</li>
+        <li>這項功能先前曾在停止偵測後自動上傳這些紀錄，已收到的紀錄依下列方式保存與刪除。</li>
+        <li>用途只有校正測速點的位置與方向、改善提醒，不會用於廣告，也不會提供給其他使用者。</li>
+        <li>保存時間：開發者收到後最多保存 90 天，之後刪除。範圍包含雲端硬碟（含「已分析」資料夾）中的紀錄檔，以及開發者電腦上的紀錄檔、資料庫和備份。依多筆紀錄算出的測速點校正結果（例如位置、方向與通過次數）不含 Android ID 或雜湊值，會繼續保留。</li>
+        <li>要求提前刪除：請寄信到下方的開發者 Email，並附上設定畫面最下方顯示的「裝置 ID」。開發者會用它找出您的紀錄，並從上述各處刪除。手機上的紀錄不受影響，您可以清除 App 資料或解除安裝來刪除；如果您開啟了 Android 的雲端備份，您自己的 Google 帳號備份中可能仍有一份，重新安裝時會還原，開發者無法存取。</li>
+    </ul>
+
+    <h3>異常報告與診斷報告</h3>
+    <ul>
+        <li>由您在「設定」按下「匯出異常報告」或「傳送報告給開發者」才會上傳，App 不會自動傳送這兩種報告。</li>
+        <li>內容包含 Android ID、App 版本、手機型號與系統版本、電量、記憶體、網路類型、App 設定與執行狀態、錯誤紀錄、步數同步狀態，以及最後的模擬座標，不包含您的真實位置。</li>
+        <li>手機上最多保留最近 200 筆異常紀錄，上傳成功後會刪除已上傳的紀錄。上傳的報告存放在開發者的 Google 雲端硬碟，目前沒有自動刪除期限，您可以透過下方聯絡方式要求刪除。</li>
     </ul>
 
     <!-- 2. AdMob -->
@@ -236,11 +308,17 @@
     <!-- 3. Firebase -->
     <h2 id="s3">3. Firebase 雲端同步</h2>
 
-    <p>本應用程式使用 <strong>Google Firebase Firestore</strong> 在雲端保存以下資料，目的是讓您重新安裝 App 或更換裝置時，設定與次數不會遺失：</p>
+    <p>本應用程式使用 <strong>Google Firebase Firestore</strong> 在雲端保存以下資料，目的是讓您重新安裝 App 時資料不會遺失，並提供通知與玩家分享功能：</p>
     <ul>
         <li>路徑規劃使用次數、廣告獎勵次數與觀看時間（確保計算公平性）。</li>
         <li>最愛地點與路線的備份（名稱與座標）。</li>
-        <li>資料以 <strong>Android ID</strong>（系統提供給本 App 的裝置識別碼）作為識別，不需要建立帳號，也不與您的 Google 帳號、姓名或電子郵件綁定。</li>
+        <li>電子寵物的狀態與金幣。</li>
+        <li>推播代碼、App 版本與最後上線時間。</li>
+        <li>兌換碼的使用紀錄（只記錄 Android ID）。</li>
+        <li>以上資料以 <strong>Android ID</strong>（系統提供給本 App 的裝置識別碼）作為識別，不需要建立帳號，也不與您的 Google 帳號、姓名或電子郵件綁定。</li>
+        <li>分享的蘑菇座標、花田座標與路線：保存座標、名稱與時間，所有使用者都看得到，不記錄是誰分享的，並會長期保存。如果您回報座標錯誤，會記錄您的 Android ID，避免重複計算。使用花田路線時，會以 Android ID 標示「使用中」，停止後刪除，最長約 4 小時後到期。</li>
+        <li>贊助時填的顯示名稱：完整名稱只存在手機。上傳前會遮住部分文字（例如「王*智」「W***」；只有一個字時不會遮住），和贊助項目、金額、時間及購買憑證一起存在 Firebase。正在使用 App 的玩家會看到遮罩後的名稱與項目。Firebase 只保留最近一筆贊助，下一筆會覆蓋。</li>
+        <li>功能點閱次數：啟用時只累加每個功能的總次數，不記錄裝置或個人。</li>
         <li>Firebase 資料受 Google 隱私政策保護：<a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
     </ul>
     <div class="info-box">
@@ -270,15 +348,38 @@
         <li>若您勾選「附上裝置資訊」：App 版本、手機品牌與型號、Android 版本，以及最近一次一鍵診斷的查詢碼。</li>
         <li>您選擇傳送的圖片（例如截圖，每則訊息最多 3 張）。圖片只透過系統的相片挑選器由您逐張選取，App 不會讀取您的相簿；上傳前會在手機上縮小並重新存檔，移除拍攝位置等 EXIF 資料。圖片存放在 Google Firebase（Cloud Storage），只有您與開發者可以讀取，並會以有效期 7 天的連結轉送到開發者的 LINE。</li>
     </ul>
-    <p>訊息會儲存在 Google Firebase（Cloud Firestore）。為了讓開發者看懂並回覆，訊息會經 <strong>Google Cloud Translation</strong> 自動翻譯，並透過 <strong>LINE Messaging API</strong>（LY Corporation）轉送到開發者的 LINE 帳號；開發者在 LINE 的回覆也會經翻譯後送回 App。部分常見問題可能先由 AI（Anthropic 的 Claude）依您的訊息與圖片自動回覆，AI 的回覆會以 AI 客服的頭像顯示，開發者仍會看到完整對話。這些服務可能在您所在國家以外的地區處理資料。</p>
-    <p>這個功能完全自願使用，不使用就不會收集上述內容。請勿在訊息中提供密碼、付款資訊等敏感資料。您可以隨時在客服聊天室按「刪除對話」，刪除儲存在 Firebase 的對話紀錄與您傳送的圖片。已轉送到開發者 LINE 的訊息副本不會因此自動刪除；如需刪除，請透過下方聯絡方式告知，開發者會手動刪除。</p>
+    <p>訊息會儲存在 Google Firebase（Cloud Firestore）。為了讓開發者看懂並回覆，訊息會經 <strong>Google Cloud Translation</strong> 自動翻譯，並透過 <strong>LINE Messaging API</strong>（LY Corporation）轉送到開發者的 LINE 帳號，轉送內容包含訊息、圖片連結、Android ID、語言，以及您勾選附上的裝置資訊，也就是會與 LY Corporation 分享這些資料；開發者在 LINE 的回覆也會經翻譯後送回 App。部分常見問題可能先由 AI（Anthropic 的 Claude）依您的訊息與圖片自動回覆，AI 的回覆會以 AI 客服的頭像顯示，開發者仍會看到完整對話。這些服務可能在您所在國家以外的地區處理資料。</p>
+    <p>這個功能完全自願使用，不使用就不會收集上述內容。請勿在訊息中提供密碼、付款資訊等敏感資料。您可以隨時在客服聊天室按「刪除對話」，刪除儲存在 Firebase 的對話紀錄與您傳送的圖片。已轉送到開發者 LINE 的訊息副本不會因此自動刪除；如需刪除，請透過下方聯絡方式告知，開發者會手動刪除。為了改進 AI 回答，部分問題與開發者的回覆會在移除電子郵件、網址、長數字、裝置 ID、座標與訂單編號後另外保存，刪除對話後仍會保留。</p>
 
     <!-- 5. OpenStreetMap -->
+    <h2 id="s4c">4-2. 玩家聊天室</h2>
+
+    <p>玩家聊天室是公開的聊天空間，只開放給年滿 18 歲的使用者。您要先設定暱稱並同意聊天規範才會加入，不加入就不會收集以下資料：</p>
+    <ul>
+        <li><strong>其他玩家看得到的資料：</strong>您的暱稱、暱稱顏色、您傳送的訊息與傳送時間。聊天室的 Firebase 匿名登入 ID 和加入時間不會顯示在畫面上，但其他聊天室成員在技術上讀得到。如果您在訊息中貼上座標，座標也會公開。App 不會自動把您的真實位置或模擬位置傳到聊天室。</li>
+        <li><strong>其他玩家看不到的資料：</strong>由 Android ID 計算出的雜湊值（用來防止被停權的裝置重新加入，以及在重新安裝後讓您用回原本的暱稱；聊天室不保存 Android ID 原值）、App 語言、您選擇的閱讀語言、是否開啟自動翻譯、每日翻譯用量、您同意的規範版本、同意規範與確認年齡的時間、最後使用時間、封鎖名單、檢舉紀錄與處分紀錄。</li>
+    </ul>
+    <p>請不要在訊息中提供自己或別人的住址、電話、真實姓名、密碼或付款資訊。聊天室目前不傳送推播通知，也不會為聊天室另外保存推播代碼。</p>
+    <p>為了讓使用不同語言的玩家看懂彼此，其他玩家看到您的訊息時，訊息文字可能會傳給 <strong>Google Cloud Translation</strong> 自動翻譯；傳送的內容不包含您的暱稱或 ID。譯文會和訊息存在一起，顯示給聊天室的其他玩家。您可以在聊天室的設定關閉自動翻譯，關閉後您只會看到原文，但您傳送的訊息仍可能為其他玩家翻譯。</p>
+    <p>訊息送出前，系統會自動檢查是否含有聯絡方式、網址或禁用字詞。有人檢舉時，開發者會查看被檢舉的訊息、前後各 5 則訊息，以及已有的譯文。被多人檢舉的訊息會自動隱藏，發言者會暫停發言 24 小時，等開發者確認，您可以透過客服聊天室申訴。聊天室的管理者（名字旁有「官方」標章）也可以直接刪除違規訊息或暫停發言，刪除前會保留一份副本供查核。遇到涉及未成年人安全、有人可能受到嚴重傷害，或法律要求的情況，我們可能把相關內容提供給主管機關。</p>
+    <p>保存時間：</p>
+    <ul>
+        <li>公開訊息和譯文：7 天後自動刪除（實際刪除可能再晚一天左右）。</li>
+        <li>改名後的舊暱稱：保留 30 天，避免他人冒用。</li>
+        <li>系統標記待查看的訊息：30 天。</li>
+        <li>檢舉紀錄、管理者刪除的訊息副本與當時的訊息內容：保存到處理完畢後 180 天；自動隱藏的訊息：180 天。</li>
+        <li>處分紀錄：一年。刪除聊天資料時仍在停權或暫停發言中的裝置，雜湊值會繼續保留，避免重新加入。</li>
+        <li>超過 180 天沒有使用聊天室：自動刪除您的暱稱與聊天資料。</li>
+    </ul>
+    <p>您可以隨時在聊天室的設定按「刪除我的聊天資料」，刪除您的暱稱、公開訊息與封鎖名單；上面列出的檢舉紀錄、處分紀錄與停權中的裝置雜湊值會依保存時間保留。不方便使用 App 時，也可以透過下方聯絡方式要求刪除。資料儲存在 Google Firebase（Cloud Firestore，台灣）。我們不會出售聊天內容或用它投放廣告，玩家聊天室的訊息也不會傳到 LINE 或 AI 服務；如果您到客服聊天室申訴，申訴內容依 4-1 處理。</p>
+
     <h2 id="s5">5. 地圖資料（OpenStreetMap / osmdroid）</h2>
 
     <p>本 App 使用 <strong>OpenStreetMap</strong>（OSM）地圖圖磚顯示地圖。當您捲動或縮放地圖時，您的裝置會向 OSM 圖磚伺服器請求下載對應的地圖區塊。</p>
     <ul>
-        <li>請求中包含一般 HTTP 資訊（IP 位址、User-Agent），<strong>不包含</strong>您的 GPS 位置或任何個人資料。</li>
+        <li>請求中包含一般 HTTP 資訊（IP 位址、User-Agent），也可能看得出您正在查看的地圖區域，但<strong>不包含</strong> Android ID 或您的姓名。</li>
+        <li>搜尋地名時，您輸入的文字會傳送到 OpenStreetMap 的 Nominatim 搜尋服務；查詢地址時，也可能由手機系統的地理編碼服務（通常是 Google）處理您輸入的文字或地圖上的座標。</li>
+        <li>使用 Google 地圖時，地圖由 Google 提供，資料依 Google 隱私政策處理。</li>
         <li>OpenStreetMap 資料以 <a href="https://opendatacommons.org/licenses/odbl/" target="_blank">ODbL 授權</a> 提供。</li>
         <li>OpenStreetMap 隱私政策：<a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank">https://wiki.osmfoundation.org/wiki/Privacy_Policy</a></li>
     </ul>
@@ -287,19 +388,20 @@
     <h2 id="s6">6. 資料儲存與分享</h2>
 
     <h3>本地儲存（不上傳）</h3>
-    <p>以下資料<strong>僅儲存於您的裝置</strong>，不會傳送至任何外部伺服器：</p>
+    <p>以下資料儲存於您的裝置，App 不會把它們同步到開發者的伺服器（您主動傳送的異常報告與診斷報告會包含部分設定與最後的模擬座標）：</p>
     <ul>
         <li>應用程式設定（語言、介面強調色、搖桿速度、GPS 間隔等）</li>
         <li>最後使用的地圖位置</li>
-        <li>廣告獎勵剩餘次數</li>
         <li>Pro 訂閱狀態快取</li>
+        <li>贊助時填的完整顯示名稱</li>
     </ul>
+    <p>如果您開啟了 Android 系統的備份功能，系統可能把部分 App 資料（例如最後的模擬座標）備份到您自己的 Google 帳號，開發者無法讀取。App 的主要設定檔與最愛清單已排除在系統備份之外。</p>
 
     <h3>我們絕不做的事</h3>
     <ul>
         <li>❌ 不出售您的個人資料給任何第三方</li>
-        <li>❌ 不與廣告商共享您的 GPS 座標或路線資料</li>
-        <li>❌ 不進行用戶行為分析追蹤（AdMob 廣告互動由 Google 獨立處理）</li>
+        <li>❌ 我們不會把您的 GPS 座標或路線資料交給廣告商（廣告 SDK 自行收集的資料見第 2 節）</li>
+        <li>❌ 不把功能使用統計用來識別您的身分（我們用 Firebase Analytics 和功能點閱次數了解哪些功能較常使用）</li>
         <li>❌ 不要求建立帳號或收集電子郵件</li>
     </ul>
 
@@ -312,37 +414,79 @@
             <tr>
                 <td>Google AdMob</td>
                 <td>Google LLC</td>
-                <td>獎勵廣告（僅免費版，選擇性觀看）</td>
+                <td>獎勵廣告（選擇性觀看），以及未訂閱測速照相時的橫幅廣告</td>
                 <td><a href="https://policies.google.com/privacy" target="_blank">查看</a></td>
+            </tr>
+            <tr>
+                <td>Unity Ads</td>
+                <td>Unity Technologies</td>
+                <td>透過 AdMob 中介提供廣告（可能收到廣告識別碼、IP 位址、裝置資訊與廣告互動記錄）</td>
+                <td><a href="https://unity.com/legal/privacy-policy" target="_blank">查看</a></td>
+            </tr>
+            <tr>
+                <td>Meta Audience Network</td>
+                <td>Meta Platforms, Inc.</td>
+                <td>透過 AdMob 中介提供廣告（可能收到廣告識別碼、IP 位址、裝置資訊與廣告互動記錄）</td>
+                <td><a href="https://www.facebook.com/privacy/policy/" target="_blank">查看</a></td>
             </tr>
             <tr>
                 <td>Firebase Firestore</td>
                 <td>Google LLC</td>
-                <td>使用次數同步、最愛備份、客服訊息、訂閱憑證</td>
+                <td>使用次數同步、最愛備份、電子寵物備份、玩家分享的座標、贊助感謝訊息、客服訊息、玩家聊天室、訂閱憑證</td>
+                <td><a href="https://firebase.google.com/support/privacy" target="_blank">查看</a></td>
+            </tr>
+            <tr>
+                <td>Firebase Analytics</td>
+                <td>Google LLC</td>
+                <td>使用情況統計（Android 版本、手機品牌與型號、App 使用事件）</td>
                 <td><a href="https://firebase.google.com/support/privacy" target="_blank">查看</a></td>
             </tr>
             <tr>
                 <td>Firebase Crashlytics</td>
                 <td>Google LLC</td>
-                <td>當機與錯誤報告</td>
+                <td>當機與錯誤報告（以 Android ID 辨識裝置，並包含最近的操作紀錄，可能含模擬座標與匯入 GPX 時的檔名）</td>
                 <td><a href="https://firebase.google.com/support/privacy" target="_blank">查看</a></td>
             </tr>
             <tr>
                 <td>Firebase Cloud Messaging / Cloud Functions</td>
                 <td>Google LLC</td>
-                <td>推播通知、客服訊息翻譯與轉送</td>
+                <td>推播通知、客服訊息翻譯與轉送、玩家聊天室</td>
                 <td><a href="https://firebase.google.com/support/privacy" target="_blank">查看</a></td>
             </tr>
             <tr>
                 <td>Google Cloud Translation</td>
                 <td>Google LLC</td>
-                <td>客服訊息自動翻譯</td>
+                <td>客服訊息和玩家聊天室訊息自動翻譯</td>
+                <td><a href="https://policies.google.com/privacy" target="_blank">查看</a></td>
+            </tr>
+            <tr>
+                <td>Google Drive / Apps Script</td>
+                <td>Google LLC</td>
+                <td>存放您上傳的測速照相行車紀錄、測速點修改內容，以及您傳送的異常報告與診斷報告</td>
+                <td><a href="https://policies.google.com/privacy" target="_blank">查看</a></td>
+            </tr>
+            <tr>
+                <td>Firebase Cloud Storage</td>
+                <td>Google LLC</td>
+                <td>存放客服聊天室的圖片</td>
+                <td><a href="https://firebase.google.com/support/privacy" target="_blank">查看</a></td>
+            </tr>
+            <tr>
+                <td>Anthropic Claude</td>
+                <td>Anthropic, PBC</td>
+                <td>客服聊天室的 AI 回覆</td>
+                <td><a href="https://www.anthropic.com/legal/privacy" target="_blank">查看</a></td>
+            </tr>
+            <tr>
+                <td>Google Maps</td>
+                <td>Google LLC</td>
+                <td>Google 地圖顯示與地址查詢</td>
                 <td><a href="https://policies.google.com/privacy" target="_blank">查看</a></td>
             </tr>
             <tr>
                 <td>LINE Messaging API</td>
                 <td>LY Corporation</td>
-                <td>把客服訊息轉送給開發者、接收開發者回覆</td>
+                <td>把客服訊息、圖片連結、Android ID、語言與您附上的裝置資訊轉送給開發者，並接收開發者回覆</td>
                 <td><a href="https://line.me/zh-hant/terms/policy/" target="_blank">查看</a></td>
             </tr>
             <tr>
@@ -354,7 +498,7 @@
             <tr>
                 <td>OpenStreetMap</td>
                 <td>OpenStreetMap Foundation</td>
-                <td>地圖圖磚顯示</td>
+                <td>地圖圖磚顯示、地名搜尋（Nominatim）</td>
                 <td><a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank">查看</a></td>
             </tr>
         </tbody>
@@ -364,6 +508,7 @@
     <h2 id="s7">7. 兒童隱私</h2>
 
     <p>本應用程式<strong>不針對 13 歲以下兒童</strong>設計，亦不會故意收集兒童的個人資訊。若您知悉未滿 13 歲兒童在未獲家長同意的情況下使用本 App，請立即聯繫我們，我們將採取必要措施。</p>
+    <p>玩家聊天室只開放給年滿 18 歲的使用者。如果您發現未成年人使用聊天室，請告訴我們，我們會移除該帳號的聊天資料。</p>
     <div class="warn-box">
         ⚠️ 本 App 使用 Google AdMob 服務。家長應確保未成年子女的裝置廣告設定符合當地法規（如歐盟 GDPR 或美國 COPPA）的要求。建議為子女啟用廣告識別碼的「退出個人化廣告」選項。
     </div>
@@ -373,7 +518,7 @@
 
     <h3>位置資料</h3>
     <ul>
-        <li>可隨時在「Android 設定 → 應用程式 → GPS Simulator → 權限」中撤銷位置授權。撤銷後 App 無法讀取真實 GPS，但 Mock GPS 功能仍可透過手動輸入座標使用。</li>
+        <li>可隨時在「Android 設定 → 應用程式 → GPS Simulator → 權限」中撤銷位置授權。撤銷後 App 無法讀取真實 GPS，測速照相也不會再記錄行車資料，但 Mock GPS 功能仍可透過手動輸入座標使用。</li>
     </ul>
 
     <h3>廣告個人化</h3>
@@ -384,8 +529,9 @@
 
     <h3>Firebase 資料</h3>
     <ul>
-        <li>Firebase 中的資料以 Android ID 識別，不包含姓名、電子郵件等身分資訊。如需確認或刪除相關紀錄，請在 App 設定畫面複製「APP ID」，透過下方聯絡方式告知我們。</li>
+        <li>使用次數和最愛備份以 Android ID 識別。兩個聊天室另外使用 Firebase 匿名登入 ID，也會保存您自己填寫的暱稱和訊息。我們不會要求您提供電子郵件。如需確認或刪除相關紀錄，請在 App 設定畫面複製「APP ID」，透過下方聯絡方式告知我們。</li>
         <li>客服聊天室的對話可以在 App 內按「刪除對話」自行刪除。</li>
+        <li>玩家聊天室的暱稱與訊息可以在 App 內按「刪除我的聊天資料」自行刪除。</li>
     </ul>
 
     <h3>本地資料</h3>
